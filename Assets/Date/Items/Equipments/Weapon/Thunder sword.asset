@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eb67706e633b8cc469e16397290801c6, type: 3}
+  m_Name: Thunder sword
+  m_EditorClassIdentifier: 
+  itemType: 1
+  itemName: Thunder sword
+  icon: {fileID: 367297872, guid: a9ca9a41598dd2e44b125928045c518f, type: 3}
+  dropChance: 0
+  equipmentType: 0
+  itemEffects:
+  - {fileID: 11400000, guid: fa76cef8620235b459a8b1e4640f9d48, type: 2}
+  Cooldown: 0
+  strength: 0
+  agility: 0
+  intelligence: 0
+  vitality: 0
+  damage: 10
+  critChange: 0
+  critPower: 0
+  maxHealth: 0
+  armor: 0
+  evasion: 0
+  magicResistance: 0
+  fireDamage: 0
+  iceDamage: 0
+  lightningDamage: 5
+  craftingMaterial:
+  - date: {fileID: 11400000, guid: 267c4078f9cfff743a8f3ff3f1a5b08c, type: 2}
+    stackSize: 1
+  - date: {fileID: 11400000, guid: 0ab743b359d87ca46b60f0050bc0bcd9, type: 2}
+    stackSize: 1
